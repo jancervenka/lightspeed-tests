@@ -10,4 +10,4 @@ repos:
       - id: ansible-lint
         files: ^playbooks/.*\.(yaml|yml)$
         additional_dependencies:
-          - ansible-core==2.22.0
+          - ansible-core==2.22.1
